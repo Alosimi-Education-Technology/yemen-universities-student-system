@@ -1,6 +1,8 @@
-# Manar Schedule System
+# Yemen Universities Student System
 
-A comprehensive university schedule management system built with React, Node.js, Express, and PostgreSQL.
+A scalable academic and student-management platform built with React, Node.js, Express, and PostgreSQL. The current codebase provides a foundation for student records, academic scheduling, role-based administration, and institutional notifications.
+
+> **Project scope:** The repository currently reflects the existing university scheduling and student-management implementation. Multi-institution onboarding and broader cross-university workflows are part of the product direction and should not be considered delivered unless implemented and verified in the code.
 
 ## 🚀 Features
 
@@ -23,8 +25,8 @@ A comprehensive university schedule management system built with React, Node.js,
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/mghalaosimi-web/manar-schedule-system.git
-   cd manar-schedule-system
+   git clone https://github.com/mghalaosimi-web/yemen-universities-student-system.git
+   cd yemen-universities-student-system
    ```
 
 2. **Install dependencies**
